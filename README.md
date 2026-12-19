@@ -38,5 +38,5 @@ Lastly, I created a testbench for the complete SPI master to simulate a 16-bit t
 
 ## References
 
-- ECE 520/L Design Project Part 1 – SPI Master Lab Manual
+- Lab Manual
 - ChatGPT
